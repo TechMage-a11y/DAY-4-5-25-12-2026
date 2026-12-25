@@ -1,0 +1,11 @@
+# Артефакты сборки Cargo
+/target
+
+# Настройки IDE (RustRover / IntelliJ IDEA / VS Code)
+.idea/
+.vscode/
+*.iml
+
+# Временные файлы БД и атомарной записи от прогонов стенда и тестов
+*.json
+*.tmp
